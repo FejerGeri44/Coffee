@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Bar</title>
+    <link rel="icon" href="assets/icons/logo.png" type="image/png">
+    <link rel="stylesheet" type="text/css" href="styles/shared/index.css">
+    <link rel="stylesheet" type="text/css" href="styles/shared/navbar.css">
+    <link rel="stylesheet" type="text/css" href="styles/homePage/hero.css">
+    <link rel="stylesheet" type="text/css" href="styles/homePage/gridSystem.css">
+    <link rel="stylesheet" type="text/css" href="styles/shared/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sonsie+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sonsie+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Birthstone&family=DM+Serif+Text:ital@0;1&family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sonsie+One&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar desktop">
+    <div class="nav-left">
+        <img src="assets/icons/logo.png" alt="Logó" class="logo" onclick="window.location.href='#'" draggable="false">
+        <span class="title">Brew Bar</span>
+    </div>
+    <div class="nav-center">
+        <button class="active">Kezdőlap</button>
+        <button onclick="window.location.href='pages/drinks.html'">Itallap</button>
+        <button onclick="window.location.href='pages/foods.html'">Étlap</button>
+        <div class="dropdown">
+            <button class="dropdown-toggle">
+                Shop
+                <img src="assets/icons/down-arrow.png" alt="Lenyíló nyíl" class="arrow-icon">
+            </button>
+            <ul class="dropdown-menu">
+                <li><a href="#">
+                    <img src="assets/icons/tshirt.png" alt="Pólók" class="list-icon">
+                    Pólók
+                </a></li>
+                <li><a href="#">
+                    <img src="assets/icons/hoodie.png" alt="Pulóverek" class="list-icon">
+                    Pulcsik
+                </a></li>
+                <li><a href="#">
+                    <img src="assets/icons/coffee-mug.png" alt="Bögrék" class="list-icon">
+                    Bögrék
+                </a></li>
+                <li><a href="#">
+                    <img src="assets/icons/cap.png" alt="Egyebek" class="list-icon">
+                    Egyebek
+                </a></li>
+            </ul>
+        </div>
+        <button>Elérhetőségek</button>
+    </div>
+    <div class="nav-right">
+        <button class="login">Bejelentkezés</button>
+    </div>
+</nav>
+<nav class="navbar mobil">
+    <div class="mobil-nav-container">
+            <img src="assets/icons/logo.png" alt="Logó" class="logo" onclick="window.location.href='#'" draggable="false">
+            <span class="title">Brew Bar</span>
+        <button class="navbar-menu-toggle" aria-label="Menü">
+            <span class="menu-icon">&#9776;</span>
+            <span class="close-icon">×</span>
+        </button>
+    </div>
+
+    <div class="mobil-menu">
+        <a href="#" class="active">Kezdőlap</a>
+        <a href="pages/drinks.html">Itallap</a>
+        <a href="pages/foods.html">Étlap</a>
+        <a href="#">Shop</a>
+        <a href="#">Elérhetőségek</a>
+        <a href="#" class="mobil-login">Bejelentkezés</a>
+    </div>
+</nav>
+
+<main>
+    <section class="hero">
+        <div class="hero-left">
+            <h1>Kézműves kávé, valódi pillanatokhoz!</h1>
+            <p>Kóstold meg a város legjobb kávéit és friss szendvicseit!</p>
+            <div class="hero-buttons">
+                <button onclick="window.location.href='pages/drinks.html'" class="primary">Itallap</button>
+                <button class="secondary">Asztalfoglalás</button>
+            </div>
+            <div class="info-boxes">
+                <div class="info"><p class="mainFocus">50&#43;</p><p class="complamentary">Termék</p></div>
+                <div class="info"><p class="mainFocus">6</p><p class="complamentary">Aktív üzlet</p></div>
+                <div class="info"><p class="mainFocus">2K&#43;</p><p class="complamentary">Elégedett vásárló</p></div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="assets/animatedCoffee.png" alt="Kávék" class="floating" draggable="false">
+        </div>
+        <h2 class="coffeeTextLeft">Caffeine</h2>
+        <h2 class="coffeeTextRight">Coffee</h2>
+    </section>
+    <section class="quote">
+        A kávé az a csoda, ami reggel emberekké változtat bennünket.
+        <span class="quote-author">Napoleon Bonaparte</span>
+    </section>
+    <section class="grid">
+        <div class="grid-location grid-item location">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2695.775782357191!2d19.057421776869734!3d47.49428117117967!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4741dc430fab5889%3A0x3677d34f2b5ca7f3!2sBudapest%2C%20Kossuth%20Lajos%20u.%2C%201053!5e0!3m2!1sen!2shu!4v1748004184245!5m2!1sen!2shu"
+                    width="100%"
+                    height="100%"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="grid-firm grid-item text">
+            <h2>Rólunk</h2>
+            <p>Kézműves kávézó szívvel-lélekkel, Budapest belvárosában.
+                Térképünkön megtekintheted üzlethelyiségünk pontos elhelyezkedését. Kávézónk a Kossuth Lajos utcában található,
+                könnyen megközelíthető tömegközlekedéssel és gyalogosan is. Hangulatos belső térrel, barátságos személyzettel és kiváló kávéval várunk mindenkit, aki egy nyugodt pillanatra vagy egy kellemes beszélgetésre vágyik.
+                Látogass el hozzánk, és tapasztald meg a valódi kávéélményt a város szívében!</p>
+        </div>
+
+        <div class="parallax-container">
+            <div class="parallax-inner">
+                <img src="assets/staff.jpg" alt="Alkalmazottaink" class="parallax-img" draggable="false">
+            </div>
+        </div>
+
+        <div class="grid-staff grid-item text background">
+            <h2>Csapatunk</h2>
+            <ul class="team-list">
+                <li>
+                    <div class="list-icons">☕</div>
+                    <div class="list-words">Szenvedélyes baristák, akik a kávét művészetként kezelik</div>
+                </li>
+                <li>
+                    <div class="list-icons">👋</div>
+                    <div class="list-words">Vendégszerető kiszolgálás</div>
+                </li>
+                <li>
+                    <div class="list-icons">🎓</div>
+                    <div class="list-words">Képzett szakemberek, akik folyamatosan fejlesztik tudásukat</div>
+                </li>
+                <li>
+                <li>
+                    <div class="list-icons">🤝</div>
+                    <div class="list-words">Egy összetartó közösség, ahol mindenki fontos</div>
+                </li>
+                <li>
+                    <div class="list-icons">🌱</div>
+                    <div class="list-words">Elkötelezettek vagyunk a fenntarthatóság és a minőség iránt</div>
+                </li>
+            </ul>
+        </div>
+
+        <div class="grid-join grid-item">
+            <img src="assets/skill.jpg" alt="Barista munka közben" class="grid-image" draggable="false">
+        </div>
+
+        <div class="grid-member grid-item text">
+            <h2>Csatlakozz hozzánk!</h2>
+            <p>
+                Nyitott pozícióink várják a kávé szerelmeseit. Legyél a csapatunk része!<br>
+                Keresünk lelkes, vendégszerető és kreatív munkatársakat, akik szívvel-lélekkel dolgoznak.
+                Ha szereted a kávét és az embereket, nálunk a helyed!
+            </p>
+            <button class="apply-button">Jelentkezés</button>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-left">
+        <a href="https://www.facebook.com/" target="_blank"><img src="assets/icons/facebook.png" alt="Facebook" class="social-icon"></a>
+        <a href="https://www.instagram.com/" target="_blank"><img src="assets/icons/instagram.png" alt="Instagram" class="social-icon"></a>
+        <a href="https://www.tiktok.com/" target="_blank"><img src="assets/icons/tiktok.png" alt="TikTok" class="social-icon"></a>
+    </div>
+
+    <div class="footer-center">
+        <p>&copy; 2025 Minden jog fenntartva.</p>
+    </div>
+
+    <div class="footer-right">
+        <a href="#">Adatvédelem</a>
+        <a href="#">Cookie szabályzat</a>
+        <a href="#">Jogi nyilatkozat</a>
+    </div>
+</footer>
+
+<script src="scripts/parallax.js"></script>
+<script src="scripts/dropdown.js"></script>
+<script src="scripts/navbar-menu-toggle.js"></script>
+</body>
+</html>

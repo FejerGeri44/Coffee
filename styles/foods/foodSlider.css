@@ -1,0 +1,86 @@
+.sandwiches {
+    margin-top: 100px;
+    position: relative;
+    width: 100%;
+}
+
+.slider-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.slider {
+    display: flex;
+    gap: 100px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 20px;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+food-card {
+    scroll-snap-align: start;
+    flex: 0 0 auto;
+}
+
+h3 {
+    color: white;
+    font-weight: 400;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-left: 5%;
+    position: relative;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    user-select: none;
+}
+
+h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100px;
+    background-color: white;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    padding: 0 12px;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease-in-out;
+}
+
+.slider-arrow:hover {
+    box-shadow: none;
+    background: none;
+    transform: scale(1.3);
+}
+
+.slider-arrow.left {
+    left: 2%;
+}
+
+.slider-arrow.right {
+    right: 2%;
+}
+
+@media (max-width: 800px) {
+    .slider {
+        margin-right: 0;
+    }
+}

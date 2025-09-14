@@ -1,0 +1,252 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    background: rgba(30, 29, 29, 0.3);
+}
+
+.navbar.desktop {
+    display: flex;
+}
+
+.navbar.mobil {
+    display: none;
+}
+
+.navbar-menu-toggle,
+.close-menu {
+    width: 50px;
+    padding: 0;
+    font-size: 2rem;
+    border: none;
+    color: white;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.navbar-menu-toggle:hover,
+.close-menu:hover {
+    background: none;
+    box-shadow: none;
+}
+
+.mobil-nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 5%;
+}
+
+.mobil-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 200px;
+    height: 100vh;
+    background: #201f1f;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 100px 50px;
+    box-shadow: 0 0 8px 0 rgba(255, 255, 255, 0.3);
+    transition: right 0.3s ease;
+    z-index: 1000;
+}
+
+.mobil-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.mobil-login {
+    border: 1px solid white;
+    text-align: center;
+    padding: 8px;
+    border-radius: 20px;
+}
+
+.mobil-menu.show {
+    right: 0;
+}
+
+.menu-icon,
+.close-icon {
+    font-size: 2rem;
+    color: white;
+    transition: opacity 0.3s ease;
+}
+
+.close-icon {
+    display: none;
+}
+
+.navbar.mobil.menu-open .menu-icon {
+    display: none;
+}
+
+.navbar.mobil.menu-open .close-icon {
+    display: inline;
+}
+
+.nav-left, .nav-center, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    padding: 8px 20px;
+    border-radius: 25px;
+    user-select: none;
+    transition:
+            background 0.3s ease,
+            color 0.3s ease,
+            transform 0.2s ease;
+}
+
+button:hover {
+    background: #4f4b4b;
+    color: #ffffff;
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    background: none;
+    font-size: 1rem;
+}
+
+.dropdown.open .dropdown-toggle {
+    background: #4f4b4b;
+    color: #ffffff;
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown-menu {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    margin-top: 5px;
+    list-style: none;
+    background: #4f4b4b;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    z-index: 100;
+    min-width: 160px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.dropdown.open .dropdown-menu {
+    max-height: 500px;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dropdown-menu li {
+    padding: 10px;
+}
+.dropdown-menu li:hover a {
+    color: black;
+}
+
+.dropdown-menu li a {
+    color: white;
+    display: block;
+    text-decoration: none;
+    padding: 4px 10px;
+}
+
+.dropdown-menu li:nth-child(1){
+    border-radius: 10px 10px 0 0;
+}
+.dropdown-menu li:nth-child(2){
+    background: #625f5f;
+}
+.dropdown-menu li:nth-child(4){
+    border-radius: 0 0 10px 10px;
+    background: #625f5f;
+}
+
+.dropdown-menu li:hover {
+    background-color: #ffffff;
+}
+
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 16px;
+}
+
+.arrow-icon {
+    width: 15px;
+    height: 15px;
+    filter: invert(1);
+    transition: transform 0.3s ease;
+}
+
+.dropdown.open .arrow-icon {
+    transform: rotate(-180deg);
+}
+
+.list-icon {
+    width: 18px;
+    height: 18px;
+    margin-right: 5px;
+}
+
+.logo {
+    height: 50px;
+    cursor: pointer;
+}
+
+.login{
+    border: 1px solid white;
+}
+.login:hover{
+    border: 1px solid #4f4b4b;
+    background: #4f4b4b;
+}
+
+@media (max-width: 1024px) {
+    .navbar.desktop {
+        display: none;
+    }
+
+    .navbar.mobil {
+        display: flex;
+    }
+}

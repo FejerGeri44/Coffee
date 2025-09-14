@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Étlap</title>
+    <link rel="icon" href="../assets/icons/logo.png" type="image/png">
+    <link rel="stylesheet" type="text/css" href="../styles/shared/index.css">
+    <link rel="stylesheet" type="text/css" href="../styles/shared/navbar.css">
+    <link rel="stylesheet" type="text/css" href="../styles/foods/foodSlider.css">
+    <link rel="stylesheet" type="text/css" href="../styles/shared/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sonsie+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Sonsie+One&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar desktop">
+    <div class="nav-left">
+        <img src="../assets/icons/logo.png" alt="Logó" class="logo" onclick="window.location.href='../index.html'" draggable="false">
+        <span class="title">Brew Bar</span>
+    </div>
+    <div class="nav-center">
+        <button onclick="window.location.href='../index.html'">Kezdőlap</button>
+        <button onclick="window.location.href='drinks.html'">Itallap</button>
+        <button class="active">Étlap</button>
+        <div class="dropdown">
+            <button class="dropdown-toggle">
+                Shop
+                <img src="../assets/icons/down-arrow.png" alt="Lenyíló nyíl" class="arrow-icon">
+            </button>
+            <ul class="dropdown-menu">
+                <li><a href="#">
+                    <img src="../assets/icons/tshirt.png" alt="Pólók" class="list-icon">
+                    Pólók
+                </a></li>
+                <li><a href="#">
+                    <img src="../assets/icons/hoodie.png" alt="Pulóverek" class="list-icon">
+                    Pulcsik
+                </a></li>
+                <li><a href="#">
+                    <img src="../assets/icons/coffee-mug.png" alt="Bögrék" class="list-icon">
+                    Bögrék
+                </a></li>
+                <li><a href="#">
+                    <img src="../assets/icons/cap.png" alt="Egyebek" class="list-icon">
+                    Egyebek
+                </a></li>
+            </ul>
+        </div>
+        <button>Elérhetőségek</button>
+    </div>
+    <div class="nav-right">
+        <button class="login">Bejelentkezés</button>
+    </div>
+</nav>
+<nav class="navbar mobil">
+    <div class="mobil-nav-container">
+        <img src="../assets/icons/logo.png" alt="Logó" class="logo" onclick="window.location.href='../index.html'" draggable="false">
+        <span class="title">Brew Bar</span>
+        <button class="navbar-menu-toggle" aria-label="Menü">
+            <span class="menu-icon">&#9776;</span>
+            <span class="close-icon">×</span>
+        </button>
+    </div>
+
+    <div class="mobil-menu">
+        <a href="../index.html">Kezdőlap</a>
+        <a href="drinks.html">Itallap</a>
+        <a href="#" class="active">Étlap</a>
+        <a href="#">Shop</a>
+        <a href="#">Elérhetőségek</a>
+        <a href="#" class="mobil-login">Bejelentkezés</a>
+    </div>
+</nav>
+
+<main>
+    <section class="sandwiches">
+        <h3>Szendvicsek</h3>
+
+        <div class="slider-wrapper">
+            <button class="slider-arrow left">&#10094;</button>
+
+            <div class="slider">
+                <food-card
+                        name="Grillezett Sajtos"
+                        description="Ropogós kenyér, olvadt sajt, egyszerű, de nagyszerű."
+                        img="../assets/foodImages/sandwiches/grilledCheese.png"
+                        cost="990 Ft"
+                        allergens="gluten,lactose">
+                </food-card>
+                <food-card
+                        name="Sonkás Sajtos"
+                        description="Hideg szendvics sonkával és sajttal, friss toast kenyérben."
+                        img="../assets/foodImages/sandwiches/hamAndCheese.png"
+                        cost="1090 Ft"
+                        allergens="gluten,lactose,egg">
+                </food-card>
+                <food-card
+                        name="Grillezett Sonkás"
+                        description="Melegszendvics sonkával és olvadt sajttal, klasszikus ízvilág."
+                        img="../assets/foodImages/sandwiches/grilledHam.png"
+                        cost="1090 Ft"
+                        allergens="gluten,lactose">
+                </food-card>
+                <food-card
+                        name="Sonkás Salátás"
+                        description="Sonka, saláta és mustáros öntet egy könnyed reggelihez."
+                        img="../assets/foodImages/sandwiches/hamAndLettuce.png"
+                        cost="1050 Ft"
+                        allergens="gluten,egg">
+                </food-card>
+                <food-card
+                        name="Grillezett Csirkés"
+                        description="Grillezett csirkemell, fokhagymás majonézzel és friss salátával."
+                        img="../assets/foodImages/sandwiches/grilledChicken.png"
+                        cost="1590 Ft"
+                        allergens="gluten">
+                </food-card>
+                <food-card
+                        name="Csirkehúsos"
+                        description="Grillezett csirkemell, friss zöldségekkel és fűszeres szósszal."
+                        img="../assets/foodImages/sandwiches/chickenSandwich.png"
+                        cost="1490 Ft"
+                        allergens="gluten,egg">
+                </food-card>
+                <food-card
+                        name="Tépett Csirkehúsos"
+                        description="Tépkedett csirkehús fűszeres szósszal és zöldségekkel töltve."
+                        img="../assets/foodImages/sandwiches/shrededChicken.png"
+                        cost="1590 Ft"
+                        allergens="gluten,lactose,egg">
+                </food-card>
+                <food-card
+                        name="BLT"
+                        description="Bacon, saláta és paradicsom friss pirítósban, klasszikus amerikai szendvics."
+                        img="../assets/foodImages/sandwiches/BLT.png"
+                        cost="1290 Ft"
+                        allergens="gluten,egg">
+                </food-card>
+            </div>
+
+            <button class="slider-arrow right">&#10095;</button>
+        </div>
+
+    </section>
+
+    <section class="sweets">
+        <h3>Édességek</h3>
+
+        <div class="slider-wrapper">
+            <button class="slider-arrow left">&#10094;</button>
+
+            <div class="slider">
+                <food-card
+                        name="Csokoládé torta szelet"
+                        description="Gazdag, rétegezett csokoládétorta ganache krémmel."
+                        img="../assets/foodImages/sweets/chocolateCake.png"
+                        cost="1290 Ft"
+                        allergens="gluten,lactose,egg">
+                </food-card>
+                <food-card
+                        name="Répatorta szelet"
+                        description="Klasszikus répatorta, krémsajtos mázzal a tetején."
+                        img="../assets/foodImages/sweets/carrotCake.png"
+                        cost="990 Ft"
+                        allergens="gluten,lactose,egg,nuts">
+                </food-card>
+                <food-card
+                        name="Sajttorta szelet"
+                        description="Lágy sajttorta ropogós kekszalapon."
+                        img="../assets/foodImages/sweets/cheeseCake.png"
+                        cost="1190 Ft"
+                        allergens="gluten,lactose,egg">
+                </food-card>
+                <food-card
+                        name="Erdei gyümölcsös torta szelet"
+                        description="Gyümölcsökkel teli, enyhén fűszeres piskóta, egy igazi kalsszikus."
+                        img="../assets/foodImages/sweets/fruitCake.png"
+                        cost="1090 Ft"
+                        allergens="gluten,lactose,egg,nuts">
+                </food-card>
+                <food-card
+                        name="Macaron"
+                        description="Francia mandulás sütemény, többféle ízben. (adag: 3 db)"
+                        img="../assets/foodImages/sweets/macaron.png"
+                        cost="990 Ft"
+                        allergens="egg,nuts">
+                </food-card>
+                <food-card
+                        name="Muffin"
+                        description="Friss muffin csokidarabokkal, tökéletes kávé mellé."
+                        img="../assets/foodImages/sweets/muffin.png"
+                        cost="790 Ft"
+                        allergens="gluten,lactose,egg">
+                </food-card>
+                <food-card
+                        name="Brownie"
+                        description="Szaftos, csokidarabos brownie, kívül ropogós, belül puha."
+                        img="../assets/foodImages/sweets/brownie.png"
+                        cost="850 Ft"
+                        allergens="gluten,lactose,egg,nuts,soybeans">
+                </food-card>
+                <food-card
+                        name="Csokis keksz"
+                        description="Óriás csokidarabos süti, kívül ropogós, belül lágy."
+                        img="../assets/foodImages/sweets/chocolateChip.png"
+                        cost="690 Ft"
+                        allergens="gluten,lactose,egg,soybeans">
+                </food-card>
+            </div>
+
+            <button class="slider-arrow right">&#10095;</button>
+        </div>
+
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-left">
+        <a href="https://www.facebook.com/" target="_blank"><img src="../assets/icons/facebook.png" alt="Facebook" class="social-icon"></a>
+        <a href="https://www.instagram.com/" target="_blank"><img src="../assets/icons/instagram.png" alt="Instagram" class="social-icon"></a>
+        <a href="https://www.tiktok.com/" target="_blank"><img src="../assets/icons/tiktok.png" alt="TikTok" class="social-icon"></a>
+    </div>
+
+    <div class="footer-center">
+        <p>&copy; 2025 Minden jog fenntartva.</p>
+    </div>
+
+    <div class="footer-right">
+        <a href="#">Adatvédelem</a>
+        <a href="#">Cookie szabályzat</a>
+        <a href="#">Jogi nyilatkozat</a>
+    </div>
+</footer>
+
+<script type="module" src="../components/foodCard.js"></script>
+<script type="module" src="../scripts/intersectionObserverFood.js"></script>
+<script src="../scripts/navbar-menu-toggle.js"></script>
+<script src="../scripts/dropdown.js"></script>
+</body>
+</html>
